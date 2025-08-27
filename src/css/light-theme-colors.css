@@ -5,9 +5,13 @@
 [data-theme='light'],
 .light {
   /* For default neutral backgrounds */
-  --color-background-default: var(--brand-colors-grey-grey000);
+  /* --color-background-default: var(--brand-colors-grey-grey000); */
+  --color-background-default: #ebf4f5;
+
   /* For secondary neutral backgrounds. */
-  --color-background-alternative: var(--brand-colors-grey-grey050);
+  /* --color-background-alternative: var(--brand-colors-grey-grey050); */
+  --color-background-alternative: #b5c6e0;
+
   /* For "hover" states that use background-default. */
   --color-background-default-hover: #f5f5f5;
   /* For "pressed" states that use background-alternative. */
